@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Интерактивный дом</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="house-wrap">
+    <img src="assets/img/house.png" class="house-img" id="houseImg" alt="Дом" />
+    <button class="hotspot" data-room="attic" style="left:13%;top:9%;width:74%;height:27%;"></button>
+    <button class="hotspot" data-room="living" style="left:10%;top:41%;width:44%;height:22%;"></button>
+    <button class="hotspot" data-room="office" style="left:56%;top:41%;width:30%;height:22%;"></button>
+    <button class="hotspot" data-room="door" style="left:10%;top:67%;width:44%;height:22%;"></button>
+    <button class="hotspot" data-room="lab" style="left:56%;top:67%;width:30%;height:22%;"></button>
+    <button class="hotspot" data-room="bike" style="left:84.5%;top:78%;width:10.5%;height:12%;"></button>
+  </div>
+
+  <section class="room-overlay" id="roomOverlay">
+    <img class="room-img" id="roomImg" alt="" />
+    <div class="room-ui"><button class="btn btn-back" id="backBtn">Назад</button></div>
+  </section>
+
+  <section class="modal" id="sportModal">
+    <div class="modal-content">
+      <h2>Спорт</h2>
+      <p>Здесь будут мои спортивные достижения 🚴</p>
+      <button class="btn" id="closeSport">Закрыть</button>
+    </div>
+  </section>
+
+  <div id="dynamicModals"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
